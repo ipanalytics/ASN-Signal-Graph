@@ -561,7 +561,7 @@
       ],
       "org": "KPN B.V.",
       "public_feed_overlap": 1,
-      "signal_count": 24,
+      "signal_count": 23,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -580,7 +580,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 24,
+          "count": 23,
           "level": "medium"
         },
         "vpn": {
@@ -606,7 +606,7 @@
       ],
       "org": "ROYALE-AS",
       "public_feed_overlap": 2,
-      "signal_count": 21,
+      "signal_count": 20,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -625,7 +625,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 18,
+          "count": 17,
           "level": "medium"
         },
         "vpn": {
@@ -825,7 +825,7 @@
       ]
     },
     {
-      "asn": 15435,
+      "asn": 214036,
       "confidence": "low",
       "country": "NL",
       "hosting_type": "infrastructure-observed",
@@ -834,9 +834,9 @@
         "tor-medium",
         "tor-overlap-infrastructure"
       ],
-      "org": "DELTA Fiber Nederland B.V.",
+      "org": "Ultahost, Inc.",
       "public_feed_overlap": 1,
-      "signal_count": 13,
+      "signal_count": 14,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -855,7 +855,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 13,
+          "count": 14,
           "level": "medium"
         },
         "vpn": {
@@ -869,7 +869,7 @@
       ]
     },
     {
-      "asn": 214036,
+      "asn": 15435,
       "confidence": "low",
       "country": "NL",
       "hosting_type": "infrastructure-observed",
@@ -878,7 +878,7 @@
         "tor-medium",
         "tor-overlap-infrastructure"
       ],
-      "org": "Ultahost, Inc.",
+      "org": "DELTA Fiber Nederland B.V.",
       "public_feed_overlap": 1,
       "signal_count": 13,
       "signals": {
@@ -1355,22 +1355,24 @@
       ]
     },
     {
-      "asn": 207083,
-      "confidence": "low",
+      "asn": 49581,
+      "confidence": "medium",
       "country": "NL",
-      "hosting_type": "infrastructure-observed",
+      "hosting_type": "public-feed-listed-asn",
       "infrastructure_role": "tor-overlap-infrastructure",
       "labels": [
         "tor-low",
+        "drop_list-high",
+        "multi-source-overlap",
         "tor-overlap-infrastructure"
       ],
-      "org": "HOSTSLIM OU",
-      "public_feed_overlap": 1,
+      "org": "Ferdinand Zink trading as Tube-Hosting",
+      "public_feed_overlap": 3,
       "signal_count": 5,
       "signals": {
         "drop_list": {
-          "count": 0,
-          "level": "none"
+          "count": 1,
+          "level": "high"
         },
         "malware": {
           "count": 0,
@@ -1381,11 +1383,11 @@
           "level": "none"
         },
         "public_feed": {
-          "count": 0,
-          "level": "none"
+          "count": 1,
+          "level": "low"
         },
         "tor": {
-          "count": 5,
+          "count": 3,
           "level": "low"
         },
         "vpn": {
@@ -1393,13 +1395,15 @@
           "level": "none"
         }
       },
-      "source_count": 1,
+      "source_count": 3,
       "sources": [
+        "bad-cidrs-v4",
+        "spamhaus-asndrop",
         "tor-radar-network"
       ]
     },
     {
-      "asn": 211019,
+      "asn": 207083,
       "confidence": "low",
       "country": "NL",
       "hosting_type": "infrastructure-observed",
@@ -1408,7 +1412,7 @@
         "tor-low",
         "tor-overlap-infrastructure"
       ],
-      "org": "Moula World LLC",
+      "org": "HOSTSLIM OU",
       "public_feed_overlap": 1,
       "signal_count": 5,
       "signals": {
@@ -1533,6 +1537,50 @@
       ]
     },
     {
+      "asn": 211019,
+      "confidence": "low",
+      "country": "NL",
+      "hosting_type": "infrastructure-observed",
+      "infrastructure_role": "tor-overlap-infrastructure",
+      "labels": [
+        "tor-low",
+        "tor-overlap-infrastructure"
+      ],
+      "org": "Moula World LLC",
+      "public_feed_overlap": 1,
+      "signal_count": 4,
+      "signals": {
+        "drop_list": {
+          "count": 0,
+          "level": "none"
+        },
+        "malware": {
+          "count": 0,
+          "level": "none"
+        },
+        "phishing": {
+          "count": 0,
+          "level": "none"
+        },
+        "public_feed": {
+          "count": 0,
+          "level": "none"
+        },
+        "tor": {
+          "count": 4,
+          "level": "low"
+        },
+        "vpn": {
+          "count": 0,
+          "level": "none"
+        }
+      },
+      "source_count": 1,
+      "sources": [
+        "tor-radar-network"
+      ]
+    },
+    {
       "asn": 213035,
       "confidence": "low",
       "country": "NL",
@@ -1619,54 +1667,6 @@
       },
       "source_count": 1,
       "sources": [
-        "tor-radar-network"
-      ]
-    },
-    {
-      "asn": 49581,
-      "confidence": "low",
-      "country": "NL",
-      "hosting_type": "public-feed-listed-asn",
-      "infrastructure_role": "tor-overlap-infrastructure",
-      "labels": [
-        "tor-low",
-        "drop_list-high",
-        "multi-source-overlap",
-        "tor-overlap-infrastructure"
-      ],
-      "org": "Ferdinand Zink trading as Tube-Hosting",
-      "public_feed_overlap": 3,
-      "signal_count": 3,
-      "signals": {
-        "drop_list": {
-          "count": 1,
-          "level": "high"
-        },
-        "malware": {
-          "count": 0,
-          "level": "none"
-        },
-        "phishing": {
-          "count": 0,
-          "level": "none"
-        },
-        "public_feed": {
-          "count": 1,
-          "level": "low"
-        },
-        "tor": {
-          "count": 1,
-          "level": "low"
-        },
-        "vpn": {
-          "count": 0,
-          "level": "none"
-        }
-      },
-      "source_count": 3,
-      "sources": [
-        "bad-cidrs-v4",
-        "spamhaus-asndrop",
         "tor-radar-network"
       ]
     },
@@ -2112,50 +2112,6 @@
       ]
     },
     {
-      "asn": 49447,
-      "confidence": "low",
-      "country": "NL",
-      "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "tor-overlap-infrastructure",
-      "labels": [
-        "tor-low",
-        "tor-overlap-infrastructure"
-      ],
-      "org": "Nice IT Services Group Inc.",
-      "public_feed_overlap": 1,
-      "signal_count": 2,
-      "signals": {
-        "drop_list": {
-          "count": 0,
-          "level": "none"
-        },
-        "malware": {
-          "count": 0,
-          "level": "none"
-        },
-        "phishing": {
-          "count": 0,
-          "level": "none"
-        },
-        "public_feed": {
-          "count": 0,
-          "level": "none"
-        },
-        "tor": {
-          "count": 2,
-          "level": "low"
-        },
-        "vpn": {
-          "count": 0,
-          "level": "none"
-        }
-      },
-      "source_count": 1,
-      "sources": [
-        "tor-radar-network"
-      ]
-    },
-    {
       "asn": 50867,
       "confidence": "low",
       "country": "NL",
@@ -2384,50 +2340,6 @@
         "tor-overlap-infrastructure"
       ],
       "org": "Feral.io Ltd",
-      "public_feed_overlap": 1,
-      "signal_count": 2,
-      "signals": {
-        "drop_list": {
-          "count": 0,
-          "level": "none"
-        },
-        "malware": {
-          "count": 0,
-          "level": "none"
-        },
-        "phishing": {
-          "count": 0,
-          "level": "none"
-        },
-        "public_feed": {
-          "count": 0,
-          "level": "none"
-        },
-        "tor": {
-          "count": 2,
-          "level": "low"
-        },
-        "vpn": {
-          "count": 0,
-          "level": "none"
-        }
-      },
-      "source_count": 1,
-      "sources": [
-        "tor-radar-network"
-      ]
-    },
-    {
-      "asn": 200912,
-      "confidence": "low",
-      "country": "NL",
-      "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "tor-overlap-infrastructure",
-      "labels": [
-        "tor-low",
-        "tor-overlap-infrastructure"
-      ],
-      "org": "Joel Krause",
       "public_feed_overlap": 1,
       "signal_count": 2,
       "signals": {
@@ -3472,6 +3384,50 @@
       ]
     },
     {
+      "asn": 49447,
+      "confidence": "low",
+      "country": "NL",
+      "hosting_type": "infrastructure-observed",
+      "infrastructure_role": "tor-overlap-infrastructure",
+      "labels": [
+        "tor-low",
+        "tor-overlap-infrastructure"
+      ],
+      "org": "Nice IT Services Group Inc.",
+      "public_feed_overlap": 1,
+      "signal_count": 1,
+      "signals": {
+        "drop_list": {
+          "count": 0,
+          "level": "none"
+        },
+        "malware": {
+          "count": 0,
+          "level": "none"
+        },
+        "phishing": {
+          "count": 0,
+          "level": "none"
+        },
+        "public_feed": {
+          "count": 0,
+          "level": "none"
+        },
+        "tor": {
+          "count": 1,
+          "level": "low"
+        },
+        "vpn": {
+          "count": 0,
+          "level": "none"
+        }
+      },
+      "source_count": 1,
+      "sources": [
+        "tor-radar-network"
+      ]
+    },
+    {
       "asn": 49471,
       "confidence": "low",
       "country": "NL",
@@ -4186,6 +4142,50 @@
         "tor-overlap-infrastructure"
       ],
       "org": "Snel.com B.V.",
+      "public_feed_overlap": 1,
+      "signal_count": 1,
+      "signals": {
+        "drop_list": {
+          "count": 0,
+          "level": "none"
+        },
+        "malware": {
+          "count": 0,
+          "level": "none"
+        },
+        "phishing": {
+          "count": 0,
+          "level": "none"
+        },
+        "public_feed": {
+          "count": 0,
+          "level": "none"
+        },
+        "tor": {
+          "count": 1,
+          "level": "low"
+        },
+        "vpn": {
+          "count": 0,
+          "level": "none"
+        }
+      },
+      "source_count": 1,
+      "sources": [
+        "tor-radar-network"
+      ]
+    },
+    {
+      "asn": 200912,
+      "confidence": "low",
+      "country": "NL",
+      "hosting_type": "infrastructure-observed",
+      "infrastructure_role": "tor-overlap-infrastructure",
+      "labels": [
+        "tor-low",
+        "tor-overlap-infrastructure"
+      ],
+      "org": "Joel Krause",
       "public_feed_overlap": 1,
       "signal_count": 1,
       "signals": {
