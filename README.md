@@ -7,9 +7,7 @@ _Русская версия: [README.ru.md](README.ru.md)_
 </p>
 
 <p align="center">
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-CC0--1.0-blue" alt="License">
-  </a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <a href="https://github.com/ipanalytics/ASN-Signal-Graph/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/ipanalytics/ASN-Signal-Graph/build.yml?branch=main" alt="CI">
   </a>
@@ -334,14 +332,8 @@ Planned additions:
 
 ## License
 
-Code in this repository is licensed under Apache-2.0.
+MITNC-1.0 (MIT + No Claude) — see [`LICENSE`](./LICENSE) for the full text. Third-party data and upstream sources keep their own terms.
 
-Published datasets and generated data artifacts are released under CC0-1.0.
-
-See:
-
-- [`LICENSE`](./LICENSE)
-- [`DATA-LICENSE`](./DATA-LICENSE)
 
 ---
 

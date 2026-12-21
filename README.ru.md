@@ -7,9 +7,7 @@ _English version: [README.md](README.md)_
 </p>
 
 <p align="center">
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-CC0--1.0-blue" alt="Лицензия">
-  </a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <a href="https://github.com/ipanalytics/ASN-Signal-Graph/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/ipanalytics/ASN-Signal-Graph/build.yml?branch=main" alt="CI">
   </a>
@@ -334,14 +332,8 @@ http://127.0.0.1:8000/site/
 
 ## Лицензия
 
-Код в этом репозитории распространяется по лицензии Apache-2.0.
+MITNC-1.0 (MIT + No Claude) — полный текст в [`LICENSE`](./LICENSE). Сторонние данные и источники сохраняют свои условия.
 
-Опубликованные наборы данных и сгенерированные артефакты данных выпускаются под лицензией CC0-1.0.
-
-См.:
-
-- [`LICENSE`](./LICENSE)
-- [`DATA-LICENSE`](./DATA-LICENSE)
 
 ---
 
