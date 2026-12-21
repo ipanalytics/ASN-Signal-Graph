@@ -2,22 +2,22 @@
   "country": "MO",
   "records": [
     {
-      "asn": 4609,
+      "asn": 60539,
       "confidence": "low",
       "country": "MO",
-      "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "tor-overlap-infrastructure",
+      "hosting_type": "public-feed-listed-asn",
+      "infrastructure_role": "public-feed-listed-infrastructure",
       "labels": [
-        "tor-low",
-        "tor-overlap-infrastructure"
+        "drop_list-high",
+        "public-feed-listed-infrastructure"
       ],
-      "org": "Companhia de Telecomunicacoes de Macau",
+      "org": "Huicast_Telecom",
       "public_feed_overlap": 1,
       "signal_count": 1,
       "signals": {
         "drop_list": {
-          "count": 0,
-          "level": "none"
+          "count": 1,
+          "level": "high"
         },
         "malware": {
           "count": 0,
@@ -32,8 +32,8 @@
           "level": "none"
         },
         "tor": {
-          "count": 1,
-          "level": "low"
+          "count": 0,
+          "level": "none"
         },
         "vpn": {
           "count": 0,
@@ -42,7 +42,7 @@
       },
       "source_count": 1,
       "sources": [
-        "tor-radar-network"
+        "spamhaus-asndrop"
       ]
     }
   ]
