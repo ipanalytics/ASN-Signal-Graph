@@ -324,17 +324,19 @@
     },
     {
       "asn": 49453,
-      "confidence": "low",
+      "confidence": "medium",
       "country": "NL",
       "hosting_type": "vpn-heavy-hosting",
-      "infrastructure_role": "vpn-overlap-infrastructure",
+      "infrastructure_role": "anonymity-overlap-infrastructure",
       "labels": [
         "vpn-high",
-        "vpn-overlap-infrastructure"
+        "tor-low",
+        "multi-source-overlap",
+        "anonymity-overlap-infrastructure"
       ],
       "org": "GLOBALLAYER",
-      "public_feed_overlap": 2,
-      "signal_count": 626,
+      "public_feed_overlap": 3,
+      "signal_count": 627,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -353,18 +355,19 @@
           "level": "medium"
         },
         "tor": {
-          "count": 0,
-          "level": "none"
+          "count": 1,
+          "level": "low"
         },
         "vpn": {
           "count": 624,
           "level": "high"
         }
       },
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "asn-vpn-multi-provider",
-        "bad-cidrs-v4"
+        "bad-cidrs-v4",
+        "tor-radar-network"
       ]
     },
     {
@@ -788,7 +791,7 @@
       ],
       "org": "DIGITALOCEAN-ASN",
       "public_feed_overlap": 3,
-      "signal_count": 389,
+      "signal_count": 390,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -807,7 +810,7 @@
           "level": "high"
         },
         "tor": {
-          "count": 76,
+          "count": 77,
           "level": "medium"
         },
         "vpn": {
@@ -1021,7 +1024,7 @@
       ],
       "org": "AS-COLOCROSSING",
       "public_feed_overlap": 3,
-      "signal_count": 355,
+      "signal_count": 353,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1040,7 +1043,7 @@
           "level": "medium"
         },
         "tor": {
-          "count": 183,
+          "count": 181,
           "level": "high"
         },
         "vpn": {
@@ -1069,7 +1072,7 @@
       ],
       "org": "OVH",
       "public_feed_overlap": 3,
-      "signal_count": 903,
+      "signal_count": 902,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1088,7 +1091,7 @@
           "level": "high"
         },
         "tor": {
-          "count": 701,
+          "count": 700,
           "level": "high"
         },
         "vpn": {
@@ -1116,7 +1119,7 @@
       ],
       "org": "AS-VULTR",
       "public_feed_overlap": 2,
-      "signal_count": 259,
+      "signal_count": 263,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1135,7 +1138,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 119,
+          "count": 123,
           "level": "high"
         },
         "vpn": {
@@ -1895,7 +1898,7 @@
       ],
       "org": "AKAMAI-LINODE-AP Akamai Connected Cloud",
       "public_feed_overlap": 2,
-      "signal_count": 184,
+      "signal_count": 186,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1914,7 +1917,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 101,
+          "count": 103,
           "level": "high"
         },
         "vpn": {
@@ -2174,7 +2177,7 @@
       ],
       "org": "HETZNER-AS",
       "public_feed_overlap": 3,
-      "signal_count": 440,
+      "signal_count": 439,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -2193,7 +2196,7 @@
           "level": "high"
         },
         "tor": {
-          "count": 354,
+          "count": 353,
           "level": "high"
         },
         "vpn": {
@@ -2673,7 +2676,7 @@
       ],
       "org": "HOSTHATCH",
       "public_feed_overlap": 2,
-      "signal_count": 60,
+      "signal_count": 59,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -2692,7 +2695,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 8,
+          "count": 7,
           "level": "low"
         },
         "vpn": {
@@ -3539,7 +3542,7 @@
       ],
       "org": "LITESERVER",
       "public_feed_overlap": 2,
-      "signal_count": 112,
+      "signal_count": 113,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -3558,7 +3561,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 82,
+          "count": 83,
           "level": "medium"
         },
         "vpn": {
@@ -3952,7 +3955,7 @@
       ],
       "org": "NETCUP-AS netcup GmbH",
       "public_feed_overlap": 3,
-      "signal_count": 348,
+      "signal_count": 350,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -3971,7 +3974,7 @@
           "level": "medium"
         },
         "tor": {
-          "count": 321,
+          "count": 323,
           "level": "high"
         },
         "vpn": {

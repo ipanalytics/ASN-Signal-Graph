@@ -138,14 +138,15 @@
       "confidence": "low",
       "country": "CZ",
       "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "vpn-overlap-infrastructure",
+      "infrastructure_role": "anonymity-overlap-infrastructure",
       "labels": [
         "vpn-low",
-        "vpn-overlap-infrastructure"
+        "tor-low",
+        "anonymity-overlap-infrastructure"
       ],
       "org": "SECURITYNET-AS",
-      "public_feed_overlap": 1,
-      "signal_count": 5,
+      "public_feed_overlap": 2,
+      "signal_count": 6,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -164,17 +165,18 @@
           "level": "none"
         },
         "tor": {
-          "count": 0,
-          "level": "none"
+          "count": 1,
+          "level": "low"
         },
         "vpn": {
           "count": 5,
           "level": "low"
         }
       },
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        "asn-vpn-multi-provider"
+        "asn-vpn-multi-provider",
+        "tor-radar-network"
       ]
     },
     {
