@@ -58,7 +58,7 @@
       ],
       "org": "OVH",
       "public_feed_overlap": 3,
-      "signal_count": 902,
+      "signal_count": 901,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -77,7 +77,7 @@
           "level": "high"
         },
         "tor": {
-          "count": 700,
+          "count": 699,
           "level": "high"
         },
         "vpn": {
@@ -196,7 +196,7 @@
       ],
       "org": "HETZNER-AS",
       "public_feed_overlap": 3,
-      "signal_count": 439,
+      "signal_count": 437,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -215,7 +215,7 @@
           "level": "high"
         },
         "tor": {
-          "count": 353,
+          "count": 351,
           "level": "high"
         },
         "vpn": {
@@ -471,7 +471,7 @@
       ],
       "org": "Oracle Corporation",
       "public_feed_overlap": 2,
-      "signal_count": 169,
+      "signal_count": 170,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -490,7 +490,7 @@
           "level": "high"
         },
         "tor": {
-          "count": 153,
+          "count": 154,
           "level": "high"
         },
         "vpn": {
@@ -605,7 +605,7 @@
       ],
       "org": "AS-VULTR",
       "public_feed_overlap": 2,
-      "signal_count": 263,
+      "signal_count": 264,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -624,7 +624,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 123,
+          "count": 124,
           "level": "high"
         },
         "vpn": {
@@ -1065,7 +1065,7 @@
       ],
       "org": "DIGITALOCEAN-ASN",
       "public_feed_overlap": 3,
-      "signal_count": 390,
+      "signal_count": 389,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1084,7 +1084,7 @@
           "level": "high"
         },
         "tor": {
-          "count": 77,
+          "count": 76,
           "level": "medium"
         },
         "vpn": {
@@ -1112,7 +1112,7 @@
       ],
       "org": "GIGAHOST",
       "public_feed_overlap": 2,
-      "signal_count": 101,
+      "signal_count": 106,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1131,7 +1131,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 68,
+          "count": 73,
           "level": "medium"
         },
         "vpn": {
@@ -1159,7 +1159,7 @@
       ],
       "org": "M247",
       "public_feed_overlap": 3,
-      "signal_count": 4937,
+      "signal_count": 4934,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1178,7 +1178,7 @@
           "level": "high"
         },
         "tor": {
-          "count": 67,
+          "count": 64,
           "level": "medium"
         },
         "vpn": {
@@ -1205,7 +1205,7 @@
       ],
       "org": "Deutsche Telekom AG",
       "public_feed_overlap": 2,
-      "signal_count": 61,
+      "signal_count": 64,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1224,7 +1224,7 @@
           "level": "medium"
         },
         "tor": {
-          "count": 58,
+          "count": 61,
           "level": "medium"
         },
         "vpn": {
@@ -1239,20 +1239,18 @@
       ]
     },
     {
-      "asn": 53667,
-      "confidence": "medium",
+      "asn": 7018,
+      "confidence": "low",
       "country": "US",
       "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "anonymity-overlap-infrastructure",
+      "infrastructure_role": "tor-overlap-infrastructure",
       "labels": [
-        "vpn-medium",
         "tor-medium",
-        "multi-source-overlap",
-        "anonymity-overlap-infrastructure"
+        "tor-overlap-infrastructure"
       ],
-      "org": "PONYNET",
-      "public_feed_overlap": 3,
-      "signal_count": 158,
+      "org": "AT&T Enterprises, LLC",
+      "public_feed_overlap": 1,
+      "signal_count": 57,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1267,22 +1265,20 @@
           "level": "none"
         },
         "public_feed": {
-          "count": 3,
-          "level": "medium"
+          "count": 0,
+          "level": "none"
         },
         "tor": {
-          "count": 58,
+          "count": 57,
           "level": "medium"
         },
         "vpn": {
-          "count": 97,
-          "level": "medium"
+          "count": 0,
+          "level": "none"
         }
       },
-      "source_count": 3,
+      "source_count": 1,
       "sources": [
-        "asn-vpn-multi-provider",
-        "bad-cidrs-v4",
         "tor-radar-network"
       ]
     },
@@ -1327,6 +1323,54 @@
       },
       "source_count": 2,
       "sources": [
+        "bad-cidrs-v4",
+        "tor-radar-network"
+      ]
+    },
+    {
+      "asn": 53667,
+      "confidence": "medium",
+      "country": "US",
+      "hosting_type": "infrastructure-observed",
+      "infrastructure_role": "anonymity-overlap-infrastructure",
+      "labels": [
+        "vpn-medium",
+        "tor-medium",
+        "multi-source-overlap",
+        "anonymity-overlap-infrastructure"
+      ],
+      "org": "PONYNET",
+      "public_feed_overlap": 3,
+      "signal_count": 157,
+      "signals": {
+        "drop_list": {
+          "count": 0,
+          "level": "none"
+        },
+        "malware": {
+          "count": 0,
+          "level": "none"
+        },
+        "phishing": {
+          "count": 0,
+          "level": "none"
+        },
+        "public_feed": {
+          "count": 3,
+          "level": "medium"
+        },
+        "tor": {
+          "count": 57,
+          "level": "medium"
+        },
+        "vpn": {
+          "count": 97,
+          "level": "medium"
+        }
+      },
+      "source_count": 3,
+      "sources": [
+        "asn-vpn-multi-provider",
         "bad-cidrs-v4",
         "tor-radar-network"
       ]
@@ -1407,50 +1451,6 @@
         },
         "tor": {
           "count": 56,
-          "level": "medium"
-        },
-        "vpn": {
-          "count": 0,
-          "level": "none"
-        }
-      },
-      "source_count": 1,
-      "sources": [
-        "tor-radar-network"
-      ]
-    },
-    {
-      "asn": 7018,
-      "confidence": "low",
-      "country": "US",
-      "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "tor-overlap-infrastructure",
-      "labels": [
-        "tor-medium",
-        "tor-overlap-infrastructure"
-      ],
-      "org": "AT&T Enterprises, LLC",
-      "public_feed_overlap": 1,
-      "signal_count": 55,
-      "signals": {
-        "drop_list": {
-          "count": 0,
-          "level": "none"
-        },
-        "malware": {
-          "count": 0,
-          "level": "none"
-        },
-        "phishing": {
-          "count": 0,
-          "level": "none"
-        },
-        "public_feed": {
-          "count": 0,
-          "level": "none"
-        },
-        "tor": {
-          "count": 55,
           "level": "medium"
         },
         "vpn": {
@@ -1651,7 +1651,7 @@
       ],
       "org": "Rica Web Services",
       "public_feed_overlap": 1,
-      "signal_count": 37,
+      "signal_count": 38,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1670,7 +1670,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 37,
+          "count": 38,
           "level": "medium"
         },
         "vpn": {
@@ -1696,7 +1696,7 @@
       ],
       "org": "ATW-AS",
       "public_feed_overlap": 2,
-      "signal_count": 38,
+      "signal_count": 39,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -1715,7 +1715,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 36,
+          "count": 37,
           "level": "medium"
         },
         "vpn": {
@@ -1916,50 +1916,6 @@
       ]
     },
     {
-      "asn": 8283,
-      "confidence": "low",
-      "country": "NL",
-      "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "tor-overlap-infrastructure",
-      "labels": [
-        "tor-medium",
-        "tor-overlap-infrastructure"
-      ],
-      "org": "Netwerkvereniging Coloclue",
-      "public_feed_overlap": 1,
-      "signal_count": 32,
-      "signals": {
-        "drop_list": {
-          "count": 0,
-          "level": "none"
-        },
-        "malware": {
-          "count": 0,
-          "level": "none"
-        },
-        "phishing": {
-          "count": 0,
-          "level": "none"
-        },
-        "public_feed": {
-          "count": 0,
-          "level": "none"
-        },
-        "tor": {
-          "count": 32,
-          "level": "medium"
-        },
-        "vpn": {
-          "count": 0,
-          "level": "none"
-        }
-      },
-      "source_count": 1,
-      "sources": [
-        "tor-radar-network"
-      ]
-    },
-    {
       "asn": 701,
       "confidence": "low",
       "country": "US",
@@ -2060,7 +2016,7 @@
       ],
       "org": "Init7 (Switzerland) Ltd.",
       "public_feed_overlap": 1,
-      "signal_count": 31,
+      "signal_count": 30,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -2079,7 +2035,7 @@
           "level": "none"
         },
         "tor": {
-          "count": 31,
+          "count": 30,
           "level": "medium"
         },
         "vpn": {
@@ -2769,6 +2725,50 @@
       ]
     },
     {
+      "asn": 199950,
+      "confidence": "low",
+      "country": "SE",
+      "hosting_type": "infrastructure-observed",
+      "infrastructure_role": "tor-overlap-infrastructure",
+      "labels": [
+        "tor-medium",
+        "tor-overlap-infrastructure"
+      ],
+      "org": "HJELM ENTERPRISES AB",
+      "public_feed_overlap": 1,
+      "signal_count": 18,
+      "signals": {
+        "drop_list": {
+          "count": 0,
+          "level": "none"
+        },
+        "malware": {
+          "count": 0,
+          "level": "none"
+        },
+        "phishing": {
+          "count": 0,
+          "level": "none"
+        },
+        "public_feed": {
+          "count": 0,
+          "level": "none"
+        },
+        "tor": {
+          "count": 18,
+          "level": "medium"
+        },
+        "vpn": {
+          "count": 0,
+          "level": "none"
+        }
+      },
+      "source_count": 1,
+      "sources": [
+        "tor-radar-network"
+      ]
+    },
+    {
       "asn": 174,
       "confidence": "low",
       "country": "US",
@@ -2825,50 +2825,6 @@
         "tor-overlap-infrastructure"
       ],
       "org": "1984 ehf",
-      "public_feed_overlap": 1,
-      "signal_count": 17,
-      "signals": {
-        "drop_list": {
-          "count": 0,
-          "level": "none"
-        },
-        "malware": {
-          "count": 0,
-          "level": "none"
-        },
-        "phishing": {
-          "count": 0,
-          "level": "none"
-        },
-        "public_feed": {
-          "count": 0,
-          "level": "none"
-        },
-        "tor": {
-          "count": 17,
-          "level": "medium"
-        },
-        "vpn": {
-          "count": 0,
-          "level": "none"
-        }
-      },
-      "source_count": 1,
-      "sources": [
-        "tor-radar-network"
-      ]
-    },
-    {
-      "asn": 199950,
-      "confidence": "low",
-      "country": "SE",
-      "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "tor-overlap-infrastructure",
-      "labels": [
-        "tor-medium",
-        "tor-overlap-infrastructure"
-      ],
-      "org": "HJELM ENTERPRISES AB",
       "public_feed_overlap": 1,
       "signal_count": 17,
       "signals": {
@@ -2992,20 +2948,18 @@
       ]
     },
     {
-      "asn": 8473,
-      "confidence": "medium",
-      "country": "SE",
+      "asn": 8283,
+      "confidence": "low",
+      "country": "NL",
       "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "anonymity-overlap-infrastructure",
+      "infrastructure_role": "tor-overlap-infrastructure",
       "labels": [
-        "vpn-low",
         "tor-medium",
-        "multi-source-overlap",
-        "anonymity-overlap-infrastructure"
+        "tor-overlap-infrastructure"
       ],
-      "org": "BAHNHOF",
-      "public_feed_overlap": 3,
-      "signal_count": 26,
+      "org": "Netwerkvereniging Coloclue",
+      "public_feed_overlap": 1,
+      "signal_count": 16,
       "signals": {
         "drop_list": {
           "count": 0,
@@ -3020,22 +2974,20 @@
           "level": "none"
         },
         "public_feed": {
-          "count": 1,
-          "level": "low"
+          "count": 0,
+          "level": "none"
         },
         "tor": {
           "count": 16,
           "level": "medium"
         },
         "vpn": {
-          "count": 9,
-          "level": "low"
+          "count": 0,
+          "level": "none"
         }
       },
-      "source_count": 3,
+      "source_count": 1,
       "sources": [
-        "asn-vpn-multi-provider",
-        "bad-cidrs-v4",
         "tor-radar-network"
       ]
     },
@@ -3438,6 +3390,54 @@
       },
       "source_count": 1,
       "sources": [
+        "tor-radar-network"
+      ]
+    },
+    {
+      "asn": 8473,
+      "confidence": "medium",
+      "country": "SE",
+      "hosting_type": "infrastructure-observed",
+      "infrastructure_role": "anonymity-overlap-infrastructure",
+      "labels": [
+        "vpn-low",
+        "tor-medium",
+        "multi-source-overlap",
+        "anonymity-overlap-infrastructure"
+      ],
+      "org": "BAHNHOF",
+      "public_feed_overlap": 3,
+      "signal_count": 25,
+      "signals": {
+        "drop_list": {
+          "count": 0,
+          "level": "none"
+        },
+        "malware": {
+          "count": 0,
+          "level": "none"
+        },
+        "phishing": {
+          "count": 0,
+          "level": "none"
+        },
+        "public_feed": {
+          "count": 1,
+          "level": "low"
+        },
+        "tor": {
+          "count": 15,
+          "level": "medium"
+        },
+        "vpn": {
+          "count": 9,
+          "level": "low"
+        }
+      },
+      "source_count": 3,
+      "sources": [
+        "asn-vpn-multi-provider",
+        "bad-cidrs-v4",
         "tor-radar-network"
       ]
     },
@@ -4074,52 +4074,6 @@
       ]
     },
     {
-      "asn": 212477,
-      "confidence": "low",
-      "country": "NL",
-      "hosting_type": "infrastructure-observed",
-      "infrastructure_role": "anonymity-overlap-infrastructure",
-      "labels": [
-        "vpn-low",
-        "tor-medium",
-        "anonymity-overlap-infrastructure"
-      ],
-      "org": "ROYALE-AS",
-      "public_feed_overlap": 2,
-      "signal_count": 17,
-      "signals": {
-        "drop_list": {
-          "count": 0,
-          "level": "none"
-        },
-        "malware": {
-          "count": 0,
-          "level": "none"
-        },
-        "phishing": {
-          "count": 0,
-          "level": "none"
-        },
-        "public_feed": {
-          "count": 0,
-          "level": "none"
-        },
-        "tor": {
-          "count": 14,
-          "level": "medium"
-        },
-        "vpn": {
-          "count": 3,
-          "level": "low"
-        }
-      },
-      "source_count": 2,
-      "sources": [
-        "asn-vpn-multi-provider",
-        "tor-radar-network"
-      ]
-    },
-    {
       "asn": 214677,
       "confidence": "low",
       "country": "IT",
@@ -4435,6 +4389,52 @@
       "sources": [
         "bad-cidrs-v4",
         "spamhaus-asndrop",
+        "tor-radar-network"
+      ]
+    },
+    {
+      "asn": 212477,
+      "confidence": "low",
+      "country": "NL",
+      "hosting_type": "infrastructure-observed",
+      "infrastructure_role": "anonymity-overlap-infrastructure",
+      "labels": [
+        "vpn-low",
+        "tor-medium",
+        "anonymity-overlap-infrastructure"
+      ],
+      "org": "ROYALE-AS",
+      "public_feed_overlap": 2,
+      "signal_count": 16,
+      "signals": {
+        "drop_list": {
+          "count": 0,
+          "level": "none"
+        },
+        "malware": {
+          "count": 0,
+          "level": "none"
+        },
+        "phishing": {
+          "count": 0,
+          "level": "none"
+        },
+        "public_feed": {
+          "count": 0,
+          "level": "none"
+        },
+        "tor": {
+          "count": 13,
+          "level": "medium"
+        },
+        "vpn": {
+          "count": 3,
+          "level": "low"
+        }
+      },
+      "source_count": 2,
+      "sources": [
+        "asn-vpn-multi-provider",
         "tor-radar-network"
       ]
     },
